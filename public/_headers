@@ -32,3 +32,8 @@ https://:project.pages.dev/*
 
 /media/parceiros/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+# Página cifrada compartilhada com fornecedor: fora do índice e sem cache.
+/gemeo-digital/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
