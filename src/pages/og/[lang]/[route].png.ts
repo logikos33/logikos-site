@@ -9,6 +9,7 @@ function titleFor(locale: Locale, route: RouteKey): string {
   const titles: Record<RouteKey, string> = {
     home: t.home.hero.sub,
     recognition: t.recognition.meta.title,
+    computerVision: t.computerVision.meta.title,
     howItWorks: t.howItWorks.meta.title,
     demos: t.demos.meta.title,
     platform: t.platform.meta.title,

@@ -1,8 +1,9 @@
 {
   "meta": {
-    "siteName": "Logikos Soluções",
+    "siteName": "Logikos Vision",
     "titleSeparator": " · ",
-    "ogAlt": "Logikos Soluções — wordmark dentro de uma caixa de detecção"
+    "ogAlt": "Logikos Soluções — wordmark dentro de uma caixa de detecção",
+    "brand": "Logikos Vision"
   },
   "a11y": {
     "skip": "Pular para o conteúdo",
@@ -36,7 +37,8 @@
     "demos": "Demos",
     "platform": "Plataforma",
     "login": "Entrar",
-    "cases": "Cases"
+    "cases": "Cases",
+    "computerVision": "Visão computacional"
   },
   "lang": {
     "pt-br": "PT",
@@ -1792,5 +1794,113 @@
     "accept": "Aceitar",
     "decline": "Recusar",
     "prefs": "Preferências de cookies"
+  },
+  "computerVision": {
+    "meta": {
+      "title": "Visão computacional industrial — o que é e onde aplicar",
+      "description": "Visão computacional na indústria: câmeras que reconhecem EPI, fogo, falhas de qualidade, contagem e zonas de risco, com alerta na hora. Modelos customizados da Logikos Vision."
+    },
+    "hero": {
+      "question": "o que é?",
+      "title": "Visão computacional para a indústria.",
+      "text": "Visão computacional é a parte da inteligência artificial que ensina um sistema a reconhecer pessoas, objetos e situações em imagens e vídeo. Na indústria, a câmera vira um sensor: vê a condição, decide e avisa a equipe no tempo da operação."
+    },
+    "uses": {
+      "question": "onde aplicar?",
+      "title": "Onde a visão computacional entra na operação.",
+      "text": "As mesmas câmeras podem fazer várias leituras ao mesmo tempo. Cada modelo é treinado com imagens da sua planta.",
+      "rows": [
+        {
+          "term": "Segurança do trabalho",
+          "text": "Detecção de EPI (capacete, colete, luva, óculos), pessoas em zonas de risco e posturas que pedem atenção ergonômica."
+        },
+        {
+          "term": "Fogo e fumaça",
+          "text": "Chama e fumaça reconhecidas na imagem, com alerta e clipe de evidência para quem precisa agir."
+        },
+        {
+          "term": "Controle de qualidade",
+          "text": "Inspeção visual automatizada: falhas de superfície, defeitos em tecido como barramento, furo e mancha, e cada peça comparada com o projeto."
+        },
+        {
+          "term": "Contagem e logística",
+          "text": "Contagem automática de peças, volumes e veículos, e a posição de cada contêiner no pátio, integrada ao WMS."
+        },
+        {
+          "term": "Presença por posto",
+          "text": "Quanto tempo cada posto ficou ocupado, sem identificar quem é a pessoa."
+        },
+        {
+          "term": "Drones e robôs",
+          "text": "O mesmo reconhecimento em inspeções aéreas, em terra e na água, onde a equipe não chega com facilidade."
+        }
+      ]
+    },
+    "how": {
+      "question": "como funciona?",
+      "title": "Da câmera ao alerta.",
+      "text": "Um projeto de visão computacional começa pela pergunta que a operação precisa responder, não pela câmera.",
+      "steps": [
+        {
+          "title": "Entendemos a operação",
+          "text": "O que precisa ser visto, onde, em que condições de luz e o que acontece quando algo é encontrado."
+        },
+        {
+          "title": "Câmeras",
+          "text": "Sempre que possível, as câmeras que já existem. Quando a tarefa pede mais detalhe, indicamos a câmera e a iluminação certas."
+        },
+        {
+          "title": "Modelo treinado",
+          "text": "O modelo aprende com imagens reais da sua planta o que precisa reconhecer."
+        },
+        {
+          "title": "Nuvem ou planta",
+          "text": "O processamento roda na nuvem ou em equipamento na própria planta, quando a resposta precisa ser imediata ou a rede é restrita."
+        },
+        {
+          "title": "Alerta e integração",
+          "text": "Aviso na tela, no celular ou na torre de sinalização, e integração com CLP, WMS ou ERP para agir sozinho quando for o caso."
+        },
+        {
+          "title": "Operação e evolução",
+          "text": "Piloto acompanhado, suporte e atualizações do modelo por conta da Logikos."
+        }
+      ]
+    },
+    "why": {
+      "question": "por que customizado?",
+      "title": "Um modelo feito para a sua operação.",
+      "text": "Modelos genéricos reconhecem o que é comum. A sua planta tem luz, ângulos, produtos e uniformes próprios. Treinar com as suas imagens é o que transforma uma demonstração em um sistema que a equipe confia."
+    },
+    "faq": {
+      "question": "perguntas frequentes",
+      "title": "Perguntas frequentes sobre visão computacional.",
+      "rows": [
+        {
+          "term": "Preciso trocar as minhas câmeras?",
+          "text": "Na maior parte dos casos, não: o sistema usa o CFTV existente. Inspeções de detalhe fino, como defeitos em tecido, pedem câmera e iluminação dedicadas."
+        },
+        {
+          "term": "Funciona sem internet?",
+          "text": "Sim. Quando a operação pede, todo o processamento fica dentro da fábrica, inclusive a parada de máquina."
+        },
+        {
+          "term": "Qual a diferença para um CFTV comum?",
+          "text": "O CFTV grava para alguém assistir depois. Com visão computacional, o sistema entende a imagem na hora e avisa só quando há algo a fazer."
+        },
+        {
+          "term": "E a LGPD?",
+          "text": "O sistema vê a condição, como EPI ou presença, e não quem é a pessoa. Sinalização, papéis em contrato e prazo de retenção da evidência fazem parte do projeto."
+        },
+        {
+          "term": "Quanto custa?",
+          "text": "Cada projeto é dimensionado para a operação, por licença ou aquisição. Não há preço público: fale com a equipe para um estudo do seu caso."
+        }
+      ]
+    },
+    "more": {
+      "question": "veja também",
+      "title": "Conheça as soluções da Logikos Vision."
+    }
   }
 }

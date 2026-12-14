@@ -27,14 +27,20 @@ const alternates = routeKey ? alternatesFor(routeKey, site) : [];
 // One card per page: title of the page on the brand composition (src/pages/og/[lang]/[route].png.ts).
 const ogImage = new URL(`/og/${locale}/${routeKey ?? 'home'}.png`, site).href;
 const otherLocale: Locale = locale === 'pt-br' ? 'en' : 'pt-br';
+// The brand people search for ("Logikos Vision") closes every title that does not already name it.
+const fullTitle = title.includes('Logikos') ? title : `${title}${t.meta.titleSeparator}${t.meta.brand}`;
+const home = new URL('/', site).href;
 
 const organization = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: COMPANY.legalName,
+  alternateName: [t.meta.brand, 'Logikos'],
   legalName: COMPANY.legalName,
-  url: new URL('/', site).href,
-  logo: new URL('/favicon.svg', site).href,
+  url: home,
+  // Google wants a raster logo of at least 112 px; the SVG favicon is not used for the knowledge panel.
+  logo: new URL('/apple-touch-icon.png', site).href,
+  description: t.home.meta.description,
   taxID: COMPANY.cnpj,
   address: {
     '@type': 'PostalAddress',
@@ -43,6 +49,16 @@ const organization = {
     addressCountry: COMPANY.country,
   },
   ...(CONTACT_EMAIL ? { email: CONTACT_EMAIL } : {}),
+};
+// Site name shown in Google results comes from WebSite on the home page.
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: t.meta.brand,
+  alternateName: ['Logikos', COMPANY.legalName],
+  url: home,
+  inLanguage: HTML_LANG[locale],
+  publisher: { '@type': 'Organization', name: COMPANY.legalName, url: home },
 };
 ---
 
@@ -54,7 +70,7 @@ const organization = {
     <!-- Display and body only: the mono swaps in later, off the critical path (captions and chips). -->
     <link rel="preload" href={spaceGrotesk} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={inter} as="font" type="font/woff2" crossorigin />
-    <title>{title}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     {canonical && <link rel="canonical" href={canonical} />}
@@ -67,7 +83,7 @@ const organization = {
     <meta name="theme-color" content={theme === 'dark' ? '#0A0A0F' : '#F4F6F8'} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t.meta.siteName} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     {canonical && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={ogImage} />
@@ -78,6 +94,7 @@ const organization = {
     <meta property="og:locale:alternate" content={OG_LOCALE[otherLocale]} />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(organization)} />
+    {routeKey === 'home' && <script type="application/ld+json" set:html={JSON.stringify(website)} />}
     <slot name="head" />
   </head>
   <body>
