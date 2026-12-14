@@ -20,6 +20,7 @@ export const OG_LOCALE: Record<Locale, string> = {
 export const ROUTES = {
   home: { 'pt-br': '/', en: '/en/' },
   recognition: { 'pt-br': '/recognition', en: '/en/recognition' },
+  computerVision: { 'pt-br': '/visao-computacional', en: '/en/computer-vision' },
   howItWorks: { 'pt-br': '/como-funciona', en: '/en/how-it-works' },
   demos: { 'pt-br': '/demos', en: '/en/demos' },
   platform: { 'pt-br': '/plataforma', en: '/en/platform' },

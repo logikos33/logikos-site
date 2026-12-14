@@ -1,0 +1,75 @@
+---
+// /visao-computacional: the search-entry page for "visão computacional" (SEO, 14/12/2026). It
+// explains the field in plain words, lists where it fits and links to every solution page.
+import DefList from '../components/DefList.astro';
+import Icon from '../components/Icon.astro';
+import PageClose from '../components/PageClose.astro';
+import PageHero from '../components/PageHero.astro';
+import Passos from '../components/Passos.astro';
+import Section from '../components/Section.astro';
+import { dict } from '../i18n';
+import { pathFor, type Locale, type RouteKey } from '../i18n/routes';
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = dict(locale);
+const p = t.computerVision;
+const LINKS = ['recognition', 'twins', 'robotics', 'cases', 'howItWorks', 'compliance'] as const satisfies readonly RouteKey[];
+const site = Astro.site ?? new URL('https://www.logikosvision.com.br');
+// FAQ answers are on the page as text; the same pairs go to search engines as FAQPage.
+const faq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  url: new URL(pathFor('computerVision', locale), site).href,
+  mainEntity: p.faq.rows.map((r) => ({ '@type': 'Question', name: r.term, acceptedAnswer: { '@type': 'Answer', text: r.text } })),
+};
+---
+
+<Base locale={locale} routeKey="computerVision" title={p.meta.title} description={p.meta.description}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faq)} />
+  <PageHero locale={locale} id="hero-title" title={p.hero.title} text={p.hero.text} quiet />
+
+  <Section id="uses-title" question={p.uses.question} title={p.uses.title} text={p.uses.text}>
+    <DefList rows={p.uses.rows} />
+  </Section>
+
+  <Section id="how-title" question={p.how.question} title={p.how.title} text={p.how.text} wide class="section--perto">
+    <Passos steps={p.how.steps} />
+  </Section>
+
+  <Section id="why-title" question={p.why.question} title={p.why.title} text={p.why.text} />
+
+  <Section id="faq-title" question={p.faq.question} title={p.faq.title}>
+    <DefList rows={p.faq.rows} />
+  </Section>
+
+  <Section id="more-title" question={p.more.question} title={p.more.title}>
+    <ul class="mais" role="list">
+      {LINKS.map((key) => (
+        <li>
+          <a class="btn btn--ghost" href={pathFor(key, locale)}>
+            {t.nav[key]}
+            <Icon name="arrow" size={18} />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Section>
+
+  <PageClose locale={locale} />
+</Base>
+
+<style>
+  .mais {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lk-space-3);
+    margin: var(--lk-space-5) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+</style>

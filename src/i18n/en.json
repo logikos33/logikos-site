@@ -1,8 +1,9 @@
 {
   "meta": {
-    "siteName": "Logikos Soluções",
+    "siteName": "Logikos Vision",
     "titleSeparator": " · ",
-    "ogAlt": "Logikos Soluções — wordmark inside a detection box"
+    "ogAlt": "Logikos Soluções — wordmark inside a detection box",
+    "brand": "Logikos Vision"
   },
   "a11y": {
     "skip": "Skip to content",
@@ -36,7 +37,8 @@
     "demos": "Demos",
     "platform": "Platform",
     "login": "Sign in",
-    "cases": "Cases"
+    "cases": "Cases",
+    "computerVision": "Computer vision"
   },
   "lang": {
     "pt-br": "PT",
@@ -1792,5 +1794,113 @@
     "accept": "Accept",
     "decline": "Decline",
     "prefs": "Cookie preferences"
+  },
+  "computerVision": {
+    "meta": {
+      "title": "Industrial computer vision — what it is and where to use it",
+      "description": "Computer vision for industry: cameras that recognize PPE, fire, quality defects, counts and risk zones, with real-time alerts. Custom models by Logikos Vision."
+    },
+    "hero": {
+      "question": "what is it?",
+      "title": "Computer vision for industry.",
+      "text": "Computer vision is the part of artificial intelligence that teaches a system to recognize people, objects and situations in images and video. In industry, the camera becomes a sensor: it sees the condition, decides and alerts the team while the operation is running."
+    },
+    "uses": {
+      "question": "where to use it?",
+      "title": "Where computer vision fits in the operation.",
+      "text": "The same cameras can run several readings at once. Each model is trained on images from your plant.",
+      "rows": [
+        {
+          "term": "Workplace safety",
+          "text": "PPE detection (helmet, vest, gloves, goggles), people in risk zones and postures that call for ergonomic attention."
+        },
+        {
+          "term": "Fire and smoke",
+          "text": "Flame and smoke recognized in the image, with an alert and an evidence clip for whoever needs to act."
+        },
+        {
+          "term": "Quality control",
+          "text": "Automated visual inspection: surface flaws, fabric defects such as barré, holes and stains, and each part compared with its design."
+        },
+        {
+          "term": "Counting and logistics",
+          "text": "Automatic counting of parts, packages and vehicles, and the position of each container in the yard, integrated with the WMS."
+        },
+        {
+          "term": "Presence per workstation",
+          "text": "How long each workstation was occupied, without identifying who the person is."
+        },
+        {
+          "term": "Drones and robots",
+          "text": "The same recognition in aerial, ground and water inspections, where the team cannot easily reach."
+        }
+      ]
+    },
+    "how": {
+      "question": "how does it work?",
+      "title": "From camera to alert.",
+      "text": "A computer vision project starts with the question the operation needs answered, not with the camera.",
+      "steps": [
+        {
+          "title": "We understand the operation",
+          "text": "What needs to be seen, where, under what light and what happens when something is found."
+        },
+        {
+          "title": "Cameras",
+          "text": "Whenever possible, the cameras you already have. When the task needs more detail, we specify the right camera and lighting."
+        },
+        {
+          "title": "Trained model",
+          "text": "The model learns what to recognize from real images of your plant."
+        },
+        {
+          "title": "Cloud or plant",
+          "text": "Processing runs in the cloud or on equipment in the plant itself, when the response must be immediate or the network is restricted."
+        },
+        {
+          "title": "Alert and integration",
+          "text": "An alert on screen, on the phone or on the signal tower, and integration with PLC, WMS or ERP to act on its own when needed."
+        },
+        {
+          "title": "Operation and evolution",
+          "text": "A supervised pilot, support and model updates handled by Logikos."
+        }
+      ]
+    },
+    "why": {
+      "question": "why custom?",
+      "title": "A model built for your operation.",
+      "text": "Generic models recognize what is common. Your plant has its own light, angles, products and uniforms. Training on your images is what turns a demo into a system the team trusts."
+    },
+    "faq": {
+      "question": "frequently asked questions",
+      "title": "Frequently asked questions about computer vision.",
+      "rows": [
+        {
+          "term": "Do I need to replace my cameras?",
+          "text": "In most cases, no: the system uses your existing CCTV. Fine-detail inspection, such as fabric defects, needs dedicated cameras and lighting."
+        },
+        {
+          "term": "Does it work without internet?",
+          "text": "Yes. When the operation requires it, all processing stays inside the factory, including stopping the machine."
+        },
+        {
+          "term": "How is it different from regular CCTV?",
+          "text": "CCTV records for someone to watch later. With computer vision, the system understands the image as it happens and alerts only when there is something to do."
+        },
+        {
+          "term": "What about data protection (LGPD)?",
+          "text": "The system sees the condition, such as PPE or presence, not who the person is. Signage, contractual roles and an evidence retention period are part of the project."
+        },
+        {
+          "term": "How much does it cost?",
+          "text": "Each project is sized for the operation, by licence or purchase. There is no public price: talk to the team for a study of your case."
+        }
+      ]
+    },
+    "more": {
+      "question": "see also",
+      "title": "Explore the Logikos Vision solutions."
+    }
   }
 }
