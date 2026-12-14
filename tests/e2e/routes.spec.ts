@@ -6,8 +6,8 @@ test.beforeEach(async ({ page }) => {
   await skipOpening(page);
 });
 
-test('the route map has 16 pages per language', () => {
-  expect(ALL_ROUTES).toHaveLength(32);
+test('the route map has 17 pages per language', () => {
+  expect(ALL_ROUTES).toHaveLength(34);
 });
 
 for (const { key, locale, path } of ALL_ROUTES) {

@@ -48,7 +48,7 @@ test('robots.txt points at the sitemap and /_marca is noindex', async ({ request
 
 test('JSON-LD Organization carries the company facts', async ({ page }) => {
   await page.goto('/');
-  const data = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? '{}');
+  const data = JSON.parse((await page.locator('script[type="application/ld+json"]').first().textContent()) ?? '{}');
   expect(data['@type']).toBe('Organization');
   expect(data.name).toBe('Logikos Soluções');
   expect(data.taxID).toBe('46.448.212/0001-37');

@@ -54,10 +54,13 @@ module.exports = {
           // 11/11/2026: Koda with alpha (+17 KB even after resizing) and the contact monitor's CSS;
           // measured 518 KB. 540 → 550 KB on 11/11/2026 (round 5): the CH6 digital-twin slide and the
           // Logikos Vision lockup in vector in the header and footer grew the HTML; measured 540.0 KB.
+          // 550 → 1040 KB on 14/12/2026: the opening became an animated WebP (#50, abertura.webp, 573 KB)
+          // and is counted as an image; measured 998 KB. Already live since #50 — the gate never ran
+          // because lint failed first. Upgrade path: a lighter opening (shorter loop or AV1 video).
           matchingUrlPattern: HOME_RE,
           assertions: {
             'resource-summary:media:size': ['error', { maxNumericValue: 210 * 1024, aggregationMethod: 'median-run' }],
-            'total-byte-weight': ['error', { maxNumericValue: 550 * 1024, aggregationMethod: 'median-run' }],
+            'total-byte-weight': ['error', { maxNumericValue: 1040 * 1024, aggregationMethod: 'median-run' }],
           },
         },
       ],
