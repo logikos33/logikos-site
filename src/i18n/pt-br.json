@@ -141,7 +141,7 @@
       "description": "A Logikos integra visão computacional à tecnologia de borda para entregar eficiência e segurança aos seus processos: modelos customizados, dimensionados para cada operação."
     },
     "opening": {
-      "label": "Abertura: o Koda liga a TV com o logo da Logikos e a câmera entra na tela",
+      "label": "Abertura: o K. liga a TV com o logo da Logikos e a câmera entra na tela",
       "skip": "Pular abertura"
     },
     "hero": {
@@ -164,11 +164,11 @@
       "infra": "Infra Automação"
     },
     "koda": {
-      "title": "Conheça o Koda.",
-      "text": "O Koda é o guia da experiência Logikos: em poucos minutos ele mostra fogo, EPI, contagem e qualidade funcionando.",
-      "cta": "Fazer o tour com o Koda",
+      "title": "Conheça o K.",
+      "text": "O K. é o guia da experiência Logikos: em poucos minutos ele mostra fogo, EPI, contagem e qualidade funcionando.",
+      "cta": "Fazer o tour com o K.",
       "note": "Sem cadastro e sem instalar nada.",
-      "alt": "Koda, o guia da experiência Logikos"
+      "alt": "K., o guia da experiência Logikos"
     },
     "problem": {
       "title": "A planta tem câmeras.",
@@ -1006,12 +1006,12 @@
   },
   "contact": {
     "chat": {
-      "title": "Fale com o Koda.",
+      "title": "Fale com o K.",
       "text": "Ele faz algumas perguntas, uma de cada vez, e passa tudo para um especialista da Logikos. Leva um minuto.",
-      "label": "Conversa com o Koda",
-      "koda": "Koda",
+      "label": "Conversa com o K.",
+      "koda": "K.",
       "you": "Você",
-      "hello": "Oi! Eu sou o Koda, da Logikos. Vou anotar o seu contato para um especialista falar com você.",
+      "hello": "Oi! Eu sou o K., da Logikos. Vou anotar o seu contato para um especialista falar com você.",
       "steps": {
         "name": "Como você se chama?",
         "company": "Prazer, {nome}! Em qual empresa você trabalha?",
@@ -1032,7 +1032,7 @@
       "thanks": "Obrigado, {nome}! Recebi tudo. Nossa equipe entra em contato assim que possível.",
       "error": "Não consegui enviar agora. Tente de novo em instantes.",
       "retry": "Tentar de novo",
-      "noscript": "A conversa com o Koda precisa de JavaScript. O nosso e-mail está no rodapé.",
+      "noscript": "A conversa com o K. precisa de JavaScript. O nosso e-mail está no rodapé.",
       "errors": {
         "required": "Preciso dessa resposta para seguir.",
         "email": "Esse e-mail não parece completo. Confere?",
@@ -1043,7 +1043,7 @@
     },
     "meta": {
       "title": "Contato — Logikos Soluções",
-      "description": "Fale com o Koda: algumas perguntas, uma de cada vez, e um especialista da Logikos retorna o contato.",
+      "description": "Fale com o K.: algumas perguntas, uma de cada vez, e um especialista da Logikos retorna o contato.",
       "descriptionNoWhatsapp": "Fale com a Logikos pelo formulário. Respondemos por e-mail ou WhatsApp."
     },
     "hero": {
@@ -1097,7 +1097,7 @@
       },
       "antiAbuse": {
         "title": "Proteção contra abuso",
-        "text": "Os formulários e a conversa com o Koda têm proteção contra robôs: um campo oculto e um limite de envios por endereço de rede. Nenhum serviço de terceiros é chamado para isso."
+        "text": "Os formulários e a conversa com o K. têm proteção contra robôs: um campo oculto e um limite de envios por endereço de rede. Nenhum serviço de terceiros é chamado para isso."
       },
       "retention": {
         "title": "Por quanto tempo",
@@ -1373,7 +1373,7 @@
       "label": "Visitantes testando o reconhecimento no estande da Fireshow 2026, rostos borrados",
       "caption": "o público · Fireshow 2026 · rostos borrados"
     },
-    "kodaAlt": "Koda, o assistente da Logikos",
+    "kodaAlt": "K., o assistente da Logikos",
     "close": {
       "title": "Quer ver isso nas suas câmeras?",
       "text": "Abra a câmera do celular e aponte para o que quiser: o modelo proprietário Logikos marca na hora. Se preferir, a experiência mostra os cenários funcionando.",

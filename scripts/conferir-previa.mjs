@@ -114,7 +114,7 @@ for (const [w, viewport, mobile] of [
   // 11 conversation
   await page.goto(B + '/contato');
   await shot('[data-chat]', '11-conversa');
-  ok('11', w, (await page.locator('[data-chat] [data-log] .msg--koda').count()) >= 2, 'Koda pergunta uma coisa por vez');
+  ok('11', w, (await page.locator('[data-chat] [data-log] .msg--koda').count()) >= 2, 'K. pergunta uma coisa por vez');
 
   // 13 + 24 Recognition cards
   await page.goto(B + '/recognition');

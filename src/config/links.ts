@@ -1,7 +1,7 @@
 // External destinations the site links to. All public; read-only inventory in
 // docs/design/baseline/INVENTARIO.md §2 (03/10/2026). Nothing here is a secret.
 
-/** The guided Logikos experience (Koda's tour of the scenarios). `?cenario=` takes fogo, epi, contagem, qualidade. */
+/** The guided Logikos experience (K.'s tour of the scenarios). `?cenario=` takes fogo, epi, contagem, qualidade. */
 export const EXPERIENCE_URL = 'https://logikosvision.com.br/experiencia/';
 
 /** The phone demo with the site's identity (feedback 11/11, item 21): the visitor's own camera. */

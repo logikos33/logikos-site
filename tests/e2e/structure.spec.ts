@@ -5,7 +5,7 @@ test.beforeEach(async ({ page }) => {
   await skipOpening(page);
 });
 
-test('home v3: sections in the approved order, Koda right after the partners, leading to the experience', async ({ page }) => {
+test('home v3: sections in the approved order, K. right after the partners, leading to the experience', async ({ page }) => {
   for (const path of ['/', '/en/']) {
     await page.goto(path);
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
@@ -25,7 +25,7 @@ test('home v3: sections in the approved order, Koda right after the partners, le
       'faq-title',
       'contato-title',
     ]);
-    // Koda: own section with the tour CTA, peeking at the wall in the hero, and out of the contact card.
+    // K.: own section with the tour CTA, peeking at the wall in the hero, and out of the contact card.
     await expect(page.locator('section.koda a.btn')).toHaveAttribute('href', 'https://logikosvision.com.br/experiencia/');
     await expect(page.locator('.espia')).toHaveAttribute('href', 'https://logikosvision.com.br/experiencia/');
     await expect(page.locator('#contato img')).toHaveCount(0);
@@ -35,7 +35,7 @@ test('home v3: sections in the approved order, Koda right after the partners, le
   }
 });
 
-test('every "talk to a specialist" opens the conversation with Koda (feedback 11/11, item 11)', async ({ page }) => {
+test('every "talk to a specialist" opens the conversation with K. (feedback 11/11, item 11)', async ({ page }) => {
   for (const path of ['/', '/recognition', '/integradores', '/robotica', '/en/']) {
     await page.goto(path);
     const hrefs = await page
@@ -192,7 +192,7 @@ test('buttons: one size, a visible hover (cyan as state), and one pair of CTAs o
     await expect.poll(() => btn.evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgb(0, 229, 255)');
     expect(rest).not.toBe('rgb(0, 229, 255)');
   }
-  // Koda's link is only Koda and the balloon, not an invisible strip under the wall.
+  // K.'s link is only K. and the balloon, not an invisible strip under the wall.
   await page.goto('/');
   const peek = await page.locator('.espia').boundingBox();
   expect(peek?.width ?? 999).toBeLessThan(420);

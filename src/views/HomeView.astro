@@ -1,8 +1,8 @@
 ---
-// Home v3 (approved 11/11/2026, SCRATCH/esboco rodada 3): dark, opening (Koda turns on the TV →
-// dive), wall of five live readings + "CAM 07 · yours", partners, Koda, problem, five channels,
+// Home v3 (approved 11/11/2026, SCRATCH/esboco rodada 3): dark, opening (K. turns on the TV →
+// dive), wall of five live readings + "CAM 07 · yours", partners, K., problem, five channels,
 // specialist band, camera → decision, Fireshow, data, FAQ, contact. "Talk to a specialist" always
-// opens the conversation with Koda on the contact page. No video downloads before
+// opens the conversation with K. on the contact page. No video downloads before
 // it is near the screen; reduced motion turns off the opening, carousel, pulse and autoplay.
 import Aguardando from '../components/Aguardando.astro';
 import Icon from '../components/Icon.astro';
@@ -20,13 +20,13 @@ const { locale } = Astro.props;
 const t = dict(locale);
 const h = t.home;
 const M = '/media/home/';
-// Koda with alpha; swap the files (and their sizes, so nothing shifts) when a higher-resolution one arrives.
+// K. with alpha; swap the files (and their sizes, so nothing shifts) when a higher-resolution one arrives.
 const KODA = {
   section: { src: `${M}koda-apresentando.webp`, w: 400, h: 365 },
   peek: { src: `${M}koda-apontando.webp`, w: 240, h: 244 },
 };
 
-/** Specialist link: the conversation with Koda on the contact page (feedback 11/11, item 11). */
+/** Specialist link: the conversation with K. on the contact page (feedback 11/11, item 11). */
 const specialist = (interest?: ChatInterest) => ({ attrs: { href: specialistHref(locale, interest) } });
 const general = specialist();
 
@@ -668,7 +668,7 @@ const srcset = (base: string) => `${base}-320.webp 320w, ${base}-480.webp 480w, 
   const root = document.documentElement;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // ---- Opening: Koda turns on the TV, the camera dives in, the site opens. Rodada soluções (12/11):
+  // ---- Opening: K. turns on the TV, the camera dives in, the site opens. Rodada soluções (12/11):
   // no <video> any more (iOS low-power mode and in-app browsers refused its autoplay and the opening
   // vanished). The poster shows first; the animated WebP is decoded off-screen and only then swapped
   // in, and the clock runs on its known length. If decoding takes over 8 s the poster dives in
@@ -1156,8 +1156,8 @@ const srcset = (base: string) => `${base}-320.webp 320w, ${base}-480.webp 480w, 
     display: none;
   }
 
-  /* Koda stands whole under the wall and points at his balloon; nothing of him hides behind the
-     cameras. Only Koda and the balloon are the link. A desktop detail: on phones he stays out of
+  /* K. stands whole under the wall and points at his balloon; nothing of him hides behind the
+     cameras. Only K. and the balloon are the link. A desktop detail: on phones he stays out of
      the way of the shortcut bar. */
   .espia {
     display: none;
@@ -1189,7 +1189,7 @@ const srcset = (base: string) => `${base}-320.webp 320w, ${base}-480.webp 480w, 
       font: 500 clamp(0.875rem, 1.1vw, 1rem) / 1.3 var(--lk-font-body);
     }
 
-    /* The tail points back at Koda's hand. */
+    /* The tail points back at K.'s hand. */
     .espia__balao::before {
       content: '';
       position: absolute;
@@ -1225,7 +1225,7 @@ const srcset = (base: string) => `${base}-320.webp 320w, ${base}-480.webp 480w, 
   }
 
   /* From 80rem side by side; the longer main call ("Request your model now") wraps the second
-     button under it when the column is too narrow, instead of running under Koda. */
+     button under it when the column is too narrow, instead of running under K. */
   @media (min-width: 80rem) {
     .heroi .acoes {
       display: flex;
@@ -1318,7 +1318,7 @@ const srcset = (base: string) => `${base}-320.webp 320w, ${base}-480.webp 480w, 
     height: clamp(1.25rem, 2.4vw, 1.75rem);
   }
 
-  /* ---------- Koda ---------- */
+  /* ---------- K. ---------- */
   .home .koda {
     border-top: 0;
   }
@@ -2193,7 +2193,7 @@ const srcset = (base: string) => `${base}-320.webp 320w, ${base}-480.webp 480w, 
     display: none;
   }
 
-  /* Portrait phones: the whole 16:9 frame (contain), enlarged so TV, Koda and logo fill the
+  /* Portrait phones: the whole 16:9 frame (contain), enlarged so TV, K. and logo fill the
      width instead of a thin strip in the dark; the logo stays inside the visible area. */
   @media (orientation: portrait) {
     .abertura__quadro {

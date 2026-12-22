@@ -2,7 +2,7 @@
 
 Prints nesta pasta (print-7..10.png). Use o impeccable (só orientação; nunca rodar launcher/detect).
 
-1. **Hero (print-7), desktop:** o Koda está embaixo/atrás da grade de vídeos, cortado. Reposicionar para ele
+1. **Hero (print-7), desktop:** o K. está embaixo/atrás da grade de vídeos, cortado. Reposicionar para ele
    aparecer inteiro e em destaque, sem sobrepor a grade. O controle "Pausar o movimento" **não pode ficar
    visível** (manter prefers-reduced-motion respeitado, sem esse botão na tela).
 2. **Seção de canais (print-8):** trocar "modelo: FireSet v1 (YOLOX-S), treinado pela Logikos · vídeo de banco"
@@ -25,7 +25,7 @@ Print `print-11-rodape.png` (rodapé com todas as páginas: Recognition, Demos, 
 Entrar, Como funciona, Plataforma, Twins, LGPD, Contato).
 
 5. **Todas essas páginas** precisam ficar no padrão da identidade visual da home nova, com as imagens que já temos
-   (cenários, Koda, Fireshow, demos) ou imagens reais — nada com cara de artefato/placeholder gerado.
+   (cenários, K., Fireshow, demos) ou imagens reais — nada com cara de artefato/placeholder gerado.
 6. **Em nenhuma página** citar nome de modelo, arquitetura ou hardware: nada de YOLO, YOLOX, RT-DETR, FireSet v1,
    NVIDIA, Jetson, "edge" com nome de placa etc. Falar "modelo proprietário Logikos" e "processamento na nuvem
    ou na planta". Varrer o repositório inteiro (páginas, metadados, alt, JSON, i18n PT e EN).
@@ -43,7 +43,7 @@ Entrar, Como funciona, Plataforma, Twins, LGPD, Contato).
    indicador, não como botões de aba em destaque. Troca automática continua, pausando no hover/foco/fora da tela.
 10. **Logos (print-13):** a logo da **Visdec está cortada** (aparece "ISDEC"). Corrigir o recorte/viewBox e
     conferir as três logos alinhadas e com o mesmo peso visual.
-11. **Contato / Falar com especialista (print-14):** transformar o formulário numa **conversa com o Koda**: ele
+11. **Contato / Falar com especialista (print-14):** transformar o formulário numa **conversa com o K.**: ele
     pergunta uma coisa de cada vez (nome → empresa → e-mail → WhatsApp → cargo opcional → o que quer resolver,
     com chips dos interesses → mensagem opcional → consentimento com link da privacidade) e no fim responde
     "Obrigado, {nome}! Recebi tudo. Nossa equipe entra em contato assim que possível." Dá para voltar e corrigir
@@ -98,7 +98,7 @@ logikos/` — caixa-frente, caixa-aberta, equipamento; e a lógica de abertura e
     menos ar morto. (A página da demo em si, r4-print-17, vai para outra frente: ver item 21.)
 19. **Formulário "Criar conta" (r4-print-22):** enxugar para **Nome, Empresa, Quantidade de câmeras, Contato
     (e-mail ou WhatsApp) e Modelo de interesse** (chips) + aceite. Layout organizado e compacto, em coluna lateral
-    ao texto no desktop. Enviar ao CRM como a conversa do Koda (`POST .../api/lead`, text/plain,
+    ao texto no desktop. Enviar ao CRM como a conversa do K. (`POST .../api/lead`, text/plain,
     `origem: "site-logikos-conta"`, `faixa_cameras`/`cameras`, `interesse`). Aplicar o mesmo enxugamento no
     formulário de Integradores (origem `site-logikos-integrador`).
 20. **Tirar o Cloudflare Turnstile de todos os formulários (r4-print-23).** O único clique obrigatório é a
@@ -119,7 +119,7 @@ região", "indeterminado"), mais concreto (exemplo de alerta/indicador de cada u
 mono pequenos estão fracos). O grid 3+2 deixa um buraco: usar o 6º espaço para um **cartão de chamada**
 (não em todos os cartões): **"Traga os seus indicadores para a plataforma"** — sinalizando que leituras,
 alertas e painéis são customizáveis para a operação do cliente, com CTA "Falar com especialista" (leva à
-conversa com o Koda, interesse "customização"). Visual diferente dos demais (destaque da marca), AA. 25. **O Vitor está repetindo feedback (r4-print-29, Recognition: "Painel na sua marca…" e "Rode o modelo no seu
+conversa com o K., interesse "customização"). Visual diferente dos demais (destaque da marca), AA. 25. **O Vitor está repetindo feedback (r4-print-29, Recognition: "Painel na sua marca…" e "Rode o modelo no seu
 navegador").** Pare de corrigir página por página: faça uma **varredura GLOBAL** e trate como regra do site:
 a. **Espaçamento vertical:** reduzir o padding/gap entre seções no token/componente compartilhado (não por
 página). Nenhuma seção pode ter faixa vazia maior que ~1 tela de respiro; meça em 1440×900 e 390 em TODAS as
@@ -139,7 +139,7 @@ precisa dizer o que resolve, o que a pessoa recebe, um exemplo concreto e o pró
 Antes de responder, abra CADA página da prévia publicada em 1440 e 390, e confira os itens 9 a 25 um a um numa
 tabela (ok/corrigido + print). Não declare pronto sem essa conferência. 26. **Página Sobre (r4-print-30) — está rasa, precisa de sentimento:**
 a. CTA secundário do herói: trocar "Falar com especialista" por **"Solicite seu modelo customizado"** (leva à
-conversa com o Koda com interesse "modelo customizado").
+conversa com o K. com interesse "modelo customizado").
 b. **Enriquecer o texto** (impeccable, tom humano, PT e EN, sem nome técnico de modelo/hardware): quem somos e
 por que existimos; **visão computacional** explicada para quem decide (a câmera que já existe passa a
 entender o que vê); **Indústria 4.0** (dados da operação em tempo real, decisões mais rápidas); as outras

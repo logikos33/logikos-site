@@ -36,7 +36,7 @@ export function mediaUrl(file: string): string {
   return MEDIA_BASE_URL ? `${MEDIA_BASE_URL}/${file}` : `/media/${file}`;
 }
 
-/** Interests Koda offers as chips in the contact conversation (sent to the CRM as text). */
+/** Interests K. offers as chips in the contact conversation (sent to the CRM as text). */
 export const CHAT_INTERESTS = [
   'fire',
   'epi',
@@ -53,7 +53,7 @@ export const CHAT_INTERESTS = [
 export type ChatInterest = (typeof CHAT_INTERESTS)[number];
 
 /**
- * "Talk to a specialist", everywhere on the site: the conversation with Koda on the contact page
+ * "Talk to a specialist", everywhere on the site: the conversation with K. on the contact page
  * (feedback 11/11, item 11), with the page's interest already picked when there is one.
  */
 export function specialistHref(locale: Locale, interest?: ChatInterest): string {
