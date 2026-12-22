@@ -51,7 +51,7 @@ module.exports = {
         {
           // Home v3: ~310 KB without video, plus the opening clip (a fresh Lighthouse session always
           // plays it). The wall videos only load after the opening, near the screen. 510 → 540 KB on
-          // 11/11/2026: Koda with alpha (+17 KB even after resizing) and the contact monitor's CSS;
+          // 11/11/2026: K. with alpha (+17 KB even after resizing) and the contact monitor's CSS;
           // measured 518 KB. 540 → 550 KB on 11/11/2026 (round 5): the CH6 digital-twin slide and the
           // Logikos Vision lockup in vector in the header and footer grew the HTML; measured 540.0 KB.
           // 550 → 1040 KB on 14/12/2026: the opening became an animated WebP (#50, abertura.webp, 573 KB)

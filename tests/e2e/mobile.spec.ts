@@ -9,7 +9,7 @@ test('mobile: hero text first, the shortcut bar in reach from the start (one pai
   await page.goto('/');
   await expect(page.locator('h1')).toBeVisible();
   await expect(page.locator('.muro .cam img').first()).toBeVisible();
-  // Koda's peek is a desktop detail; on a phone it stays out of the way.
+  // K.'s peek is a desktop detail; on a phone it stays out of the way.
   await expect(page.locator('.espia')).toBeHidden();
   // The bar is the hero's pair of buttons: visible on arrival, the hero's own are not rendered.
   const bar = page.locator('[data-barra]');

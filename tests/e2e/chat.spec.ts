@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
-// Feedback 11/11, item 11: /contato is a conversation with Koda that posts the lead to the CRM.
+// Feedback 11/11, item 11: /contato is a conversation with K. that posts the lead to the CRM.
 // The CRM is always intercepted here — never a real request with test data.
 const CRM = 'https://brandschutz.logikosvision.com.br/api/lead';
 
@@ -10,7 +10,7 @@ async function answer(page: Page, value: string) {
   await page.keyboard.press('Enter');
 }
 
-test('one question at a time, keyboard only, to the CRM contract; Koda thanks by name', async ({ page }) => {
+test('one question at a time, keyboard only, to the CRM contract; K. thanks by name', async ({ page }) => {
   const posts: Record<string, unknown>[] = [];
   await page.route(CRM, async (route) => {
     expect(route.request().headers()['content-type']).toMatch(/^text\/plain/);
@@ -69,12 +69,12 @@ test('an answer can be edited, and errors say what to fix', async ({ page }) => 
   await page.getByRole('button', { name: /Corrigir a resposta: Como você se chama/ }).click();
   await expect(page.locator('#chat-nome')).toHaveValue('Ana');
   await answer(page, 'Ana Lima');
-  // Back to the first open question (the email), with the new name in Koda's line.
+  // Back to the first open question (the email), with the new name in K.'s line.
   await expect(page.locator('#chat-email')).toBeFocused();
   await expect(page.locator('[data-log]')).toContainText('Prazer, Ana!');
 });
 
-test('if the CRM fails, Koda says so, keeps the answers and retries with the same event', async ({ page }) => {
+test('if the CRM fails, K. says so, keeps the answers and retries with the same event', async ({ page }) => {
   const ids: string[] = [];
   let fail = true;
   await page.route(CRM, async (route) => {

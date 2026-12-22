@@ -1,8 +1,8 @@
 ---
-// The contact form as a conversation with Koda (feedback 11/11, item 11): one question at a time
+// The contact form as a conversation with K. (feedback 11/11, item 11): one question at a time
 // (name → company → email → WhatsApp → role? → interests → message? → consent), every answer can be
 // edited, and the lead goes straight to the CRM. Keyboard and screen readers: the current question
-// is the input's label, Koda's new line is announced in a status region, focus follows the step.
+// is the input's label, K.'s new line is announced in a status region, focus follows the step.
 // Without JavaScript the email link stands in.
 import { CRM_LEAD_URL } from '../config/links';
 import { dict } from '../i18n';
@@ -136,7 +136,7 @@ const texts = {
       return i < 0 ? STEPS.length - 1 : i;
     };
 
-    // The log is redrawn from the answers: Koda's question and the visitor's reply, with "Edit".
+    // The log is redrawn from the answers: K.'s question and the visitor's reply, with "Edit".
     const draw = () => {
       log.replaceChildren(bubble('koda', T.hello));
       STEPS.forEach((s, i) => {
