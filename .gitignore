@@ -12,3 +12,6 @@ test-results/
 .lighthouseci/
 *.log
 .DS_Store
+
+# Conteúdo privado: sai de workers/medicao/montar.mjs e nunca entra neste repositório público.
+workers/medicao/pagina.html
