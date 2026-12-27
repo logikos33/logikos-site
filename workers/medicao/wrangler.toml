@@ -1,0 +1,22 @@
+# Página de campo com porta de código. Mesmo padrão das outras páginas reservadas. Deploy: ver README.md.
+name = "logikos-medicao"
+main = "worker.js"
+compatibility_date = "2026-10-30"
+workers_dev = false
+preview_urls = false
+# Só www: o endereço raiz já redireciona para cá, e os dados ficam presos a um único endereço no aparelho.
+routes = [{ pattern = "www.logikosvision.com.br/medicao*", zone_name = "logikosvision.com.br" }]
+
+[[rules]]
+type = "Text"
+globs = ["**/sw.js"]
+fallthrough = true
+
+[vars]
+SAL = "d7a91adad1d6fdb02bbc37c0"
+
+# Tentativas de código por IP.
+[[ratelimits]]
+name = "TENTATIVAS"
+namespace_id = "7701"
+simple = { limit = 10, period = 60 }
